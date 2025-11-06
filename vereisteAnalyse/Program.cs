@@ -9,6 +9,9 @@
             Console.WriteLine("Gebruikersnaam: ");
             string inputUser = Console.ReadLine();
 
+            Console.WriteLine("Password: ");
+            string inputPass = Console.ReadLine();
+
 
         }
     }
